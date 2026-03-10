@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Form</title>
+</head>
+<body>
+    <h2>Feedback Form</h2>
+    <form action="Feedback" method="post">
+        Name: <input type="text" name="name" required><br><br>
+        Email: <input type="email" name="email" required><br><br>
+        Phone: <input type="text" name="phone"><br><br> 
+        Department:
+        <select name="department">
+            <option value="CSE">CSE</option>
+            <option value="CSE AIML">CSE AIML</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="ME">ME</option>
+            <option value="BIO TECH">BIO TECH</option>
+            <option value="NURSING">NURSING</option>
+        </select><br><br>
+        Rating:
+        <input type="radio" name="rating" value="1">1
+        <input type="radio" name="rating" value="2">2
+        <input type="radio" name="rating" value="3">3
+        <input type="radio" name="rating" value="4">4
+        <input type="radio" name="rating" value="5">5<br><br>
+        Feedback: <textarea name="message" rows="5" cols="30" required></textarea><br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
